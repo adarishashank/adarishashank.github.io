@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-11-28T01:36:44Z",
+  "refreshed_at": "2026-11-28T23:55:31Z",
   "source": "graphql",
   "breakdown": {
     "totalCommitContributions": 32,
@@ -1529,6 +1529,10 @@
     {
       "d": "2026-11-28",
       "c": 0
+    },
+    {
+      "d": "2026-11-29",
+      "c": 0
     }
   ],
   "weekday": [
@@ -1606,6 +1610,26 @@
   ],
   "repos": [
     {
+      "name": "adarishashank.github.io",
+      "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-11-28T01:36:47Z",
+      "created_at": "2026-10-05T05:25:30Z",
+      "url": "https://github.com/adarishashank/adarishashank.github.io",
+      "topics": [
+        "data-engineering",
+        "github-actions",
+        "medallion-architecture",
+        "portfolio",
+        "python"
+      ],
+      "homepage": "https://adarishashank.github.io"
+    },
+    {
       "name": "adarishashank",
       "description": "Config files for my GitHub profile.",
       "language": "Python",
@@ -1668,26 +1692,6 @@
       "homepage": ""
     },
     {
-      "name": "adarishashank.github.io",
-      "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-11-27T04:22:51Z",
-      "created_at": "2026-10-05T05:25:30Z",
-      "url": "https://github.com/adarishashank/adarishashank.github.io",
-      "topics": [
-        "data-engineering",
-        "github-actions",
-        "medallion-architecture",
-        "portfolio",
-        "python"
-      ],
-      "homepage": "https://adarishashank.github.io"
-    },
-    {
       "name": "pbi-validator",
       "description": "End-to-end Power BI report validation: compare reports A vs B with headless Chromium, screenshot & data diffs, and AI triage via NVIDIA open models",
       "language": "JavaScript",
@@ -1717,6 +1721,30 @@
       "type": "PushEvent",
       "repo": "adarishashank/adarishashank.github.io",
       "created_at": "2026-11-27T04:22:41Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28551921410",
+      "type": "PushEvent",
+      "repo": "adarishashank/adarishashank",
+      "created_at": "2026-11-27T04:19:29Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28550798079",
+      "type": "PushEvent",
+      "repo": "adarishashank/adarishashank",
+      "created_at": "2026-11-27T04:04:03Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28550075361",
+      "type": "PushEvent",
+      "repo": "adarishashank/adarishashank",
+      "created_at": "2026-11-27T03:55:07Z",
       "summary": "pushed to main",
       "public": true
     },
@@ -2356,6 +2384,14 @@
     },
     {
       "date": "2026-11-28",
+      "followers": "1",
+      "following": "5",
+      "public_repos": "10",
+      "stars": "0",
+      "contributions_last_year": "235"
+    },
+    {
+      "date": "2026-11-29",
       "followers": "1",
       "following": "5",
       "public_repos": "10",

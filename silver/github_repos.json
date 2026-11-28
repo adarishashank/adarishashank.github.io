@@ -1,5 +1,25 @@
 [
   {
+    "name": "adarishashank.github.io",
+    "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
+    "language": "Python",
+    "stars": 0,
+    "forks": 0,
+    "fork": false,
+    "archived": false,
+    "pushed_at": "2026-11-28T01:36:47Z",
+    "created_at": "2026-10-05T05:25:30Z",
+    "url": "https://github.com/adarishashank/adarishashank.github.io",
+    "topics": [
+      "data-engineering",
+      "github-actions",
+      "medallion-architecture",
+      "portfolio",
+      "python"
+    ],
+    "homepage": "https://adarishashank.github.io"
+  },
+  {
     "name": "adarishashank",
     "description": "Config files for my GitHub profile.",
     "language": "Python",
@@ -60,26 +80,6 @@
       "unity-catalog"
     ],
     "homepage": ""
-  },
-  {
-    "name": "adarishashank.github.io",
-    "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
-    "language": "Python",
-    "stars": 0,
-    "forks": 0,
-    "fork": false,
-    "archived": false,
-    "pushed_at": "2026-11-27T04:22:51Z",
-    "created_at": "2026-10-05T05:25:30Z",
-    "url": "https://github.com/adarishashank/adarishashank.github.io",
-    "topics": [
-      "data-engineering",
-      "github-actions",
-      "medallion-architecture",
-      "portfolio",
-      "python"
-    ],
-    "homepage": "https://adarishashank.github.io"
   },
   {
     "name": "pbi-validator",

@@ -1,8 +1,8 @@
 {
-  "refreshed_at": "2026-11-28T23:55:31Z",
+  "refreshed_at": "2026-11-30T00:41:34Z",
   "source": "graphql",
   "breakdown": {
-    "totalCommitContributions": 32,
+    "totalCommitContributions": 43,
     "totalPullRequestContributions": 0,
     "totalPullRequestReviewContributions": 0,
     "totalIssueContributions": 0,
@@ -18,23 +18,23 @@
     "bio": "Lead Data Engineer. Azure Databricks, Unity Catalog, real-time streaming. I migrate enterprise data platforms and prove the numbers match.",
     "followers": 1,
     "following": 5,
-    "public_repos": 10,
+    "public_repos": 11,
     "stars": 0,
     "member_years": 8.9
   },
   "totals": {
-    "last_year": 235,
-    "ytd": 231,
-    "last_30": 177,
-    "active_days": 28,
-    "all_time_tracked": 235,
+    "last_year": 247,
+    "ytd": 243,
+    "last_30": 189,
+    "active_days": 29,
+    "all_time_tracked": 247,
     "best_day": {
       "d": "2026-11-08",
       "c": 30
     }
   },
   "streak": {
-    "current": 0,
+    "current": 1,
     "longest": 12,
     "longest_start": "2026-11-05",
     "longest_end": "2026-11-16"
@@ -43,7 +43,7 @@
     1,
     3,
     6,
-    13
+    12
   ],
   "calendar": [
     {
@@ -1532,6 +1532,10 @@
     },
     {
       "d": "2026-11-29",
+      "c": 12
+    },
+    {
+      "d": "2026-11-30",
       "c": 0
     }
   ],
@@ -1542,7 +1546,7 @@
     15,
     26,
     35,
-    47
+    59
   ],
   "monthly": [
     {
@@ -1591,13 +1595,17 @@
     },
     {
       "m": "2026-11",
-      "c": 177
+      "c": 189
     }
   ],
   "languages": [
     {
       "name": "Python",
       "repos": 3
+    },
+    {
+      "name": "TypeScript",
+      "repos": 1
     },
     {
       "name": "HTML",
@@ -1610,6 +1618,20 @@
   ],
   "repos": [
     {
+      "name": "openai-codex-event-hyderabad",
+      "description": "OpenAI Codex Event - Hyderabad: code, demos, notes, and resources.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-11-29T09:35:37Z",
+      "created_at": "2026-11-29T06:44:55Z",
+      "url": "https://github.com/adarishashank/openai-codex-event-hyderabad",
+      "topics": [],
+      "homepage": ""
+    },
+    {
       "name": "adarishashank.github.io",
       "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
       "language": "Python",
@@ -1617,7 +1639,7 @@
       "forks": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-11-28T01:36:47Z",
+      "pushed_at": "2026-11-28T23:55:34Z",
       "created_at": "2026-10-05T05:25:30Z",
       "url": "https://github.com/adarishashank/adarishashank.github.io",
       "topics": [
@@ -1717,6 +1739,46 @@
   ],
   "events": [
     {
+      "id": "28653349736",
+      "type": "PushEvent",
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "created_at": "2026-11-29T07:30:30Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "21624294800",
+      "type": "PublicEvent",
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "created_at": "2026-11-29T06:44:55Z",
+      "summary": "made the repo public",
+      "public": true
+    },
+    {
+      "id": "28578539295",
+      "type": "PushEvent",
+      "repo": "adarishashank/adarishashank",
+      "created_at": "2026-11-27T04:38:28Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28590492468",
+      "type": "PushEvent",
+      "repo": "adarishashank/Teradata2DDL",
+      "created_at": "2026-11-27T04:28:56Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28605426520",
+      "type": "PushEvent",
+      "repo": "adarishashank/TD_ADB-Conversion-Tool",
+      "created_at": "2026-11-27T04:28:54Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
       "id": "28438174642",
       "type": "PushEvent",
       "repo": "adarishashank/adarishashank.github.io",
@@ -1733,10 +1795,26 @@
       "public": true
     },
     {
+      "id": "28608756278",
+      "type": "PushEvent",
+      "repo": "adarishashank/adarishashank",
+      "created_at": "2026-11-27T04:04:35Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
       "id": "28550798079",
       "type": "PushEvent",
       "repo": "adarishashank/adarishashank",
       "created_at": "2026-11-27T04:04:03Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28588545745",
+      "type": "PushEvent",
+      "repo": "adarishashank/adarishashank",
+      "created_at": "2026-11-27T04:02:59Z",
       "summary": "pushed to main",
       "public": true
     },
@@ -1898,54 +1976,6 @@
       "repo": "adarishashank/pbi-validator",
       "created_at": "2026-11-07T06:01:58Z",
       "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "26448923625",
-      "type": "PushEvent",
-      "repo": "adarishashank/pbi-validator",
-      "created_at": "2026-11-06T23:35:27Z",
-      "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "26387599954",
-      "type": "CreateEvent",
-      "repo": "adarishashank/pbi-validator",
-      "created_at": "2026-11-06T16:41:21Z",
-      "summary": "created branch main",
-      "public": true
-    },
-    {
-      "id": "16907343946",
-      "type": "PublicEvent",
-      "repo": "adarishashank/inkonweb-smart-vehicle-qr-tags",
-      "created_at": "2026-10-10T17:42:23Z",
-      "summary": "made the repo public",
-      "public": true
-    },
-    {
-      "id": "23159069865",
-      "type": "CreateEvent",
-      "repo": "adarishashank/adarishashank.github.io",
-      "created_at": "2026-10-05T05:25:37Z",
-      "summary": "created branch main",
-      "public": true
-    },
-    {
-      "id": "22939425171",
-      "type": "PushEvent",
-      "repo": "adarishashank/adarishashank",
-      "created_at": "2026-10-03T20:20:44Z",
-      "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "23029203820",
-      "type": "CreateEvent",
-      "repo": "adarishashank/adarishashank",
-      "created_at": "2026-10-03T17:01:01Z",
-      "summary": "created branch main",
       "public": true
     }
   ],
@@ -2397,6 +2427,14 @@
       "public_repos": "10",
       "stars": "0",
       "contributions_last_year": "235"
+    },
+    {
+      "date": "2026-11-30",
+      "followers": "1",
+      "following": "5",
+      "public_repos": "11",
+      "stars": "0",
+      "contributions_last_year": "247"
     }
   ]
 }

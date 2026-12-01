@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-11-30T00:41:34Z",
+  "refreshed_at": "2026-12-01T08:42:14Z",
   "source": "graphql",
   "breakdown": {
     "totalCommitContributions": 43,
@@ -34,7 +34,7 @@
     }
   },
   "streak": {
-    "current": 1,
+    "current": 0,
     "longest": 12,
     "longest_start": "2026-11-05",
     "longest_end": "2026-11-16"
@@ -1537,6 +1537,10 @@
     {
       "d": "2026-11-30",
       "c": 0
+    },
+    {
+      "d": "2026-12-01",
+      "c": 0
     }
   ],
   "weekday": [
@@ -1549,10 +1553,6 @@
     59
   ],
   "monthly": [
-    {
-      "m": "2025-12",
-      "c": 4
-    },
     {
       "m": "2026-01",
       "c": 5
@@ -1596,6 +1596,10 @@
     {
       "m": "2026-11",
       "c": 189
+    },
+    {
+      "m": "2026-12",
+      "c": 0
     }
   ],
   "languages": [
@@ -1618,6 +1622,26 @@
   ],
   "repos": [
     {
+      "name": "adarishashank.github.io",
+      "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-11-30T00:41:37Z",
+      "created_at": "2026-10-05T05:25:30Z",
+      "url": "https://github.com/adarishashank/adarishashank.github.io",
+      "topics": [
+        "data-engineering",
+        "github-actions",
+        "medallion-architecture",
+        "portfolio",
+        "python"
+      ],
+      "homepage": "https://adarishashank.github.io"
+    },
+    {
       "name": "openai-codex-event-hyderabad",
       "description": "OpenAI Codex Event - Hyderabad: code, demos, notes, and resources.",
       "language": "TypeScript",
@@ -1630,26 +1654,6 @@
       "url": "https://github.com/adarishashank/openai-codex-event-hyderabad",
       "topics": [],
       "homepage": ""
-    },
-    {
-      "name": "adarishashank.github.io",
-      "description": "Portfolio of Shashank Adari, Lead Data Engineer. Built by a nightly Python pipeline, deployed with GitHub Actions.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "fork": false,
-      "archived": false,
-      "pushed_at": "2026-11-28T23:55:34Z",
-      "created_at": "2026-10-05T05:25:30Z",
-      "url": "https://github.com/adarishashank/adarishashank.github.io",
-      "topics": [
-        "data-engineering",
-        "github-actions",
-        "medallion-architecture",
-        "portfolio",
-        "python"
-      ],
-      "homepage": "https://adarishashank.github.io"
     },
     {
       "name": "adarishashank",
@@ -1739,10 +1743,42 @@
   ],
   "events": [
     {
+      "id": "28715660357",
+      "type": "PushEvent",
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "created_at": "2026-11-29T08:25:12Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28714108004",
+      "type": "PushEvent",
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "created_at": "2026-11-29T08:04:10Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28713948576",
+      "type": "PushEvent",
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "created_at": "2026-11-29T08:02:28Z",
+      "summary": "pushed to entire/checkpoints/v1",
+      "public": true
+    },
+    {
       "id": "28653349736",
       "type": "PushEvent",
       "repo": "adarishashank/openai-codex-event-hyderabad",
       "created_at": "2026-11-29T07:30:30Z",
+      "summary": "pushed to main",
+      "public": true
+    },
+    {
+      "id": "28710433736",
+      "type": "PushEvent",
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "created_at": "2026-11-29T07:15:53Z",
       "summary": "pushed to main",
       "public": true
     },
@@ -1943,38 +1979,6 @@
       "type": "PushEvent",
       "repo": "adarishashank/pbi-validator",
       "created_at": "2026-11-08T07:10:47Z",
-      "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "26523441876",
-      "type": "PushEvent",
-      "repo": "adarishashank/pbi-validator",
-      "created_at": "2026-11-08T06:26:40Z",
-      "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "26533054683",
-      "type": "PushEvent",
-      "repo": "adarishashank/pbi-validator",
-      "created_at": "2026-11-08T05:12:06Z",
-      "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "26537936257",
-      "type": "PushEvent",
-      "repo": "adarishashank/pbi-validator",
-      "created_at": "2026-11-08T05:11:42Z",
-      "summary": "pushed to main",
-      "public": true
-    },
-    {
-      "id": "26583964050",
-      "type": "PushEvent",
-      "repo": "adarishashank/pbi-validator",
-      "created_at": "2026-11-07T06:01:58Z",
       "summary": "pushed to main",
       "public": true
     }
@@ -2430,6 +2434,14 @@
     },
     {
       "date": "2026-11-30",
+      "followers": "1",
+      "following": "5",
+      "public_repos": "11",
+      "stars": "0",
+      "contributions_last_year": "247"
+    },
+    {
+      "date": "2026-12-01",
       "followers": "1",
       "following": "5",
       "public_repos": "11",

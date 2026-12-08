@@ -44,3 +44,4 @@
 {"id":"22126389921","type":"PullRequestEvent","repo":"databrickslabs/dqx","created_at":"2026-12-03T11:31:47Z","summary":"opened PR #1796:","public":true}
 {"id":"22149664149","type":"IssueCommentEvent","repo":"databrickslabs/dqx","created_at":"2026-12-03T15:29:52Z","summary":"commented on #1420","public":true}
 {"id":"22152406546","type":"IssueCommentEvent","repo":"databrickslabs/dqx","created_at":"2026-12-03T15:56:20Z","summary":"commented on #1420","public":true}
+{"id":"22533481896","type":"IssueCommentEvent","repo":"databrickslabs/dqx","created_at":"2026-12-07T11:12:44Z","summary":"commented on #1420","public":true}

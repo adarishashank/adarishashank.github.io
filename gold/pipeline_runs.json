@@ -1,5 +1,102 @@
 [
   {
+    "run_id": "#66",
+    "trigger": "schedule",
+    "commit": "6eab90c",
+    "started_at": "2026-12-08T06:14:01Z",
+    "status": "SUCCEEDED",
+    "duration_ms": 1652,
+    "tasks": [
+      {
+        "name": "bronze.ingest_github",
+        "status": "SUCCEEDED",
+        "duration_ms": 1484,
+        "metrics": {
+          "repos": 12,
+          "events": 41,
+          "calendar_days": 367,
+          "calendar_source": "graphql",
+          "authenticated": true
+        },
+        "error": null
+      },
+      {
+        "name": "silver.merge_github",
+        "status": "SUCCEEDED",
+        "duration_ms": 4,
+        "metrics": {
+          "contributions": {
+            "rows": 430,
+            "inserted": 1,
+            "updated": 1
+          },
+          "events": {
+            "rows": 47,
+            "inserted": 1
+          },
+          "repos": {
+            "rows": 12
+          },
+          "profile_daily": {
+            "rows": 64,
+            "inserted": 1,
+            "updated": 0
+          }
+        },
+        "error": null
+      },
+      {
+        "name": "silver.parse_posts",
+        "status": "SUCCEEDED",
+        "duration_ms": 22,
+        "metrics": {
+          "published": 2,
+          "draft": 0,
+          "scheduled": 0
+        },
+        "error": null
+      },
+      {
+        "name": "gold.aggregate",
+        "status": "SUCCEEDED",
+        "duration_ms": 14,
+        "metrics": {
+          "calendar_days": 374,
+          "events": 30,
+          "repos": 6,
+          "posts": 2
+        },
+        "error": null
+      },
+      {
+        "name": "quality.expectations",
+        "status": "SUCCEEDED",
+        "duration_ms": 1,
+        "metrics": {
+          "passed": 8,
+          "total": 8,
+          "warnings": 0
+        },
+        "error": null
+      },
+      {
+        "name": "serve.render_site",
+        "status": "SUCCEEDED",
+        "duration_ms": 126,
+        "metrics": {
+          "pages": 7,
+          "tables": 12
+        },
+        "error": null
+      }
+    ],
+    "dq": {
+      "passed": 8,
+      "total": 8,
+      "warnings": 0
+    }
+  },
+  {
     "run_id": "#65",
     "trigger": "schedule",
     "commit": "6eab90c",
@@ -2799,103 +2896,6 @@
         "name": "serve.render_site",
         "status": "SUCCEEDED",
         "duration_ms": 131,
-        "metrics": {
-          "pages": 7,
-          "tables": 12
-        },
-        "error": null
-      }
-    ],
-    "dq": {
-      "passed": 8,
-      "total": 8,
-      "warnings": 0
-    }
-  },
-  {
-    "run_id": "#36",
-    "trigger": "schedule",
-    "commit": "583963a",
-    "started_at": "2026-11-07T22:14:11Z",
-    "status": "SUCCEEDED",
-    "duration_ms": 2292,
-    "tasks": [
-      {
-        "name": "bronze.ingest_github",
-        "status": "SUCCEEDED",
-        "duration_ms": 2081,
-        "metrics": {
-          "repos": 33,
-          "events": 2,
-          "calendar_days": 371,
-          "calendar_source": "graphql",
-          "authenticated": true
-        },
-        "error": null
-      },
-      {
-        "name": "silver.merge_github",
-        "status": "SUCCEEDED",
-        "duration_ms": 6,
-        "metrics": {
-          "contributions": {
-            "rows": 399,
-            "inserted": 1,
-            "updated": 0
-          },
-          "events": {
-            "rows": 6,
-            "inserted": 2
-          },
-          "repos": {
-            "rows": 33
-          },
-          "profile_daily": {
-            "rows": 35,
-            "inserted": 1,
-            "updated": 0
-          }
-        },
-        "error": null
-      },
-      {
-        "name": "silver.parse_posts",
-        "status": "SUCCEEDED",
-        "duration_ms": 22,
-        "metrics": {
-          "published": 2,
-          "draft": 0,
-          "scheduled": 0
-        },
-        "error": null
-      },
-      {
-        "name": "gold.aggregate",
-        "status": "SUCCEEDED",
-        "duration_ms": 17,
-        "metrics": {
-          "calendar_days": 372,
-          "events": 6,
-          "repos": 8,
-          "posts": 2
-        },
-        "error": null
-      },
-      {
-        "name": "quality.expectations",
-        "status": "SUCCEEDED",
-        "duration_ms": 1,
-        "metrics": {
-          "passed": 8,
-          "total": 8,
-          "warnings": 0
-        },
-        "error": null
-      },
-      {
-        "name": "serve.render_site",
-        "status": "SUCCEEDED",
-        "duration_ms": 164,
         "metrics": {
           "pages": 7,
           "tables": 12

@@ -57,3 +57,4 @@
 {"id":"22980544254","type":"PullRequestReviewEvent","repo":"databrickslabs/dqx","created_at":"2026-12-10T15:47:15Z","summary":"reviewed PR #1796","public":true}
 {"id":"22982652327","type":"PullRequestReviewEvent","repo":"databrickslabs/dqx","created_at":"2026-12-10T16:05:21Z","summary":"reviewed PR #1796","public":true}
 {"id":"23015271206","type":"IssueCommentEvent","repo":"databrickslabs/dqx","created_at":"2026-12-10T20:47:12Z","summary":"commented on #1587","public":true}
+{"id":"23752563231","type":"PullRequestEvent","repo":"databrickslabs/dqx","created_at":"2026-12-16T22:49:28Z","summary":"merged PR #1796:","public":true}

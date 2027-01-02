@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-31T23:51:00Z",
+  "refreshed_at": "2027-01-02T00:01:41Z",
   "source": "graphql",
   "breakdown": {
     "totalCommitContributions": 41,
@@ -25,7 +25,7 @@
   "totals": {
     "last_year": 271,
     "ytd": 0,
-    "last_30": 28,
+    "last_30": 26,
     "active_days": 35,
     "all_time_tracked": 275,
     "best_day": {
@@ -46,34 +46,6 @@
     12
   ],
   "calendar": [
-    {
-      "d": "2025-12-21",
-      "c": 0
-    },
-    {
-      "d": "2025-12-22",
-      "c": 0
-    },
-    {
-      "d": "2025-12-23",
-      "c": 0
-    },
-    {
-      "d": "2025-12-24",
-      "c": 4
-    },
-    {
-      "d": "2025-12-25",
-      "c": 0
-    },
-    {
-      "d": "2025-12-26",
-      "c": 0
-    },
-    {
-      "d": "2025-12-27",
-      "c": 0
-    },
     {
       "d": "2025-12-28",
       "c": 0
@@ -1553,6 +1525,10 @@
     {
       "d": "2027-01-01",
       "c": 0
+    },
+    {
+      "d": "2027-01-02",
+      "c": 0
     }
   ],
   "weekday": [
@@ -1641,7 +1617,7 @@
       "forks": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-31T00:09:42Z",
+      "pushed_at": "2026-12-31T23:51:04Z",
       "created_at": "2026-10-05T05:25:30Z",
       "url": "https://github.com/adarishashank/adarishashank.github.io",
       "topics": [
@@ -2694,6 +2670,14 @@
     },
     {
       "date": "2027-01-01",
+      "followers": "1",
+      "following": "6",
+      "public_repos": "12",
+      "stars": "1",
+      "contributions_last_year": "271"
+    },
+    {
+      "date": "2027-01-02",
       "followers": "1",
       "following": "6",
       "public_repos": "12",
